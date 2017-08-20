@@ -10,9 +10,8 @@ This project is made to generate music with a rnn-gan model.
 * tqdm
 
 # The Model
-Our model processes midi files into note on, note off timestamp events for 156 notes. A Generative LSTM is used to produce the next timestamp by training it to predict P(**v**<sub>i+1</sub>|**v**<sub>i</sub>...**v**<sub>0</sub>). 
+Our model processes midi files into note on, note off timestamp events for 156 notes. A Generative LSTM is used to produce the next timestamp by training it to predict a likely next note given some random noise and the LSTM cell state (previous notes). P(**v<sub>n</sub>**| **sample(gaussian_distribution)**, **state**). 
 
-A discriminative model will eventually be used to further train the model.
 
 # Training
 The model is trained on a collection of [classical piano midi files](http://www.piano-midi.de/). Currently only Beethoven.
