@@ -1,5 +1,6 @@
 <br />
 This project is made to generate music with a rnn-gan model.
+It is still in development and may change frequently.
 <hr />
 
 # Dependencies
